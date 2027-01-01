@@ -1,1 +1,57 @@
-{"schemaVersion":2,"aeps":[]}
+{
+  "schemaVersion": 2,
+  "aeps": [
+    {
+      "name": "哪吒 L 独立状态栏增强",
+      "package": "com.hozonauto.systemui",
+      "author": {
+        "id": "muwindown",
+        "name": "Pan",
+        "contact": "",
+        "homepage": "",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZAUWsD4k3c/4xs6n4XjJyAqP4WoS0gAzO6jsKURp4b9HJFaGhwPQMBEah2aoOTqvippN9SD6fDoR2oCcvYPvBA=="
+      },
+      "enhancementId": "neta-ep32-systemui-adas-v121",
+      "id": "8c553b9f000d535826d398c326dc26ca2b9488ae90a0d0d28d01ce608381efe2:neta-ep32-systemui-adas-v121",
+      "authorKeyFingerprint": "8c553b9f000d535826d398c326dc26ca2b9488ae90a0d0d28d01ce608381efe2",
+      "versions": [
+        {
+          "name": "哪吒 L 独立状态栏增强",
+          "package": "com.hozonauto.systemui",
+          "author": {
+            "id": "muwindown",
+            "name": "Pan",
+            "contact": "",
+            "homepage": "",
+            "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZAUWsD4k3c/4xs6n4XjJyAqP4WoS0gAzO6jsKURp4b9HJFaGhwPQMBEah2aoOTqvippN9SD6fDoR2oCcvYPvBA=="
+          },
+          "enhancementId": "neta-ep32-systemui-adas-v121",
+          "releaseId": "sui121-270101-r1",
+          "updateTime": "2027-01-01 16:07:03",
+          "description": "哪吒 L V1.2.1 独立状态栏增强 · 正式版\n\n🚘 驾驶信息\n显示巡航设定速度、辅助驾驶状态、限速与禁令。车辆识别限速优先；车辆明确报 0 且桌面送来有效完整快照时，可补显道路限速，最长 15 秒。状态栏与 SR 的限速可能不同。\n\n🚦 红绿灯与读秒\n搭配同版本、支持投递的多窗口桌面，打开 SR 第二页首按钮。灯组独立显示，跟随桌面字体与主题，无有效灯态时隐藏。音乐和通话优先。\n\n↔️ 图标排序\n横屏接管时，停稳挂 P 挡，点 LCC/NNP 图标或长按电池调整顺序，保存后在本机使用。原厂半屏布局不变。\n\n独立状态栏免费，无需激活码。请按系统版本选包，交通信息仅作辅助，以实际道路为准。",
+          "compatibility": {
+            "allOf": [
+              {
+                "property": "ro.hozon.car.code",
+                "equals": "5"
+              }
+            ],
+            "stockPackageVersionName": "1.1.40",
+            "stockApkSha256": "e9ef9f651804c05c1a3d2e24575c15e6eed2f8ce18abe719f0e9eade7b0208a7"
+          },
+          "apkSha256": "c286b3cfd163b65cd1146380ca4306da46d2f0ccbbb490d9ddc6bb341637ca5c",
+          "apkSize": 82055758,
+          "activationMode": "none",
+          "recipientKeyId": "aep2-platform-1",
+          "hostMinVersionCode": 228,
+          "id": "sui121-270101-r1",
+          "formatVersion": 2,
+          "authorKeyFingerprint": "8c553b9f000d535826d398c326dc26ca2b9488ae90a0d0d28d01ce608381efe2",
+          "aep": "https://github.com/pan-aaa/aep-updates/raw/refs/heads/main/software/systemui/l-1.21/0171287de655cd0227e89ba404c9714d9433fe63bf98e1e702535972fb5dff00.aep",
+          "aepSha256": "0171287de655cd0227e89ba404c9714d9433fe63bf98e1e702535972fb5dff00",
+          "aepSize": 82059148
+        }
+      ]
+    }
+  ]
+}
